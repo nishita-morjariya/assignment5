@@ -1,0 +1,108 @@
+<!-- React – JSON-server and Firebase Real Time Database
+
+• Question 1: What do you mean by RESTful web services?
+
+RESTful web services are web services that follow the REST (Representational State Transfer) architectural style to enable communication between computer systems over the internet.
+
+• Question 2: What is Json-Server? How we use in React ?
+
+json-server is a mock REST API tool that allows you to quickly create a full fake backend using a simple JSON file. It’s often used in development and testing environments to simulate real API behavior without needing a live server.
+
+Great for local testing
+
+Helps you build and test UIs without a real backend
+
+Mimics real API behavior including CRUD operations
+
+
+• Question 3: How do you fetch data from a Json-server API in React? Explain the role of
+fetch() or axios() in making API requests.
+
+To fetch data from a json-server (or any REST API) in a React app, we typically use either:
+
+✅ fetch() — built-in JavaScript function
+
+✅ axios — a promise-based HTTP client library
+
+
+• Question 4: What is Firebase? What features does Firebase offer?
+
+Firebase is a Backend-as-a-Service (BaaS) platform developed by Google that provides a suite of tools to help developers build and manage web and mobile applications quickly and efficiently—without managing servers.
+
+Firebase handles many backend tasks such as:
+
+Authentication
+
+Real-time databases
+
+File storage
+
+Hosting
+
+Analytics
+
+Push notifications
+
+• Question 5: Discuss the importance of handling errors and loading states when working with APIs in React
+
+When building React applications that fetch data from APIs (like json-server, Firebase, or any backend), it’s crucial to manage:
+
+Loading State – What happens while the data is being fetched
+
+Error State – What happens if the fetch fails
+
+Context API
+
+• Question 1: What is the Context API in React? How is it used to manage global state across multiple components?
+
+The Context API is a built-in feature in React that allows you to share global state or values (like user info, themes, language, etc.) across multiple components—without passing props manually at every level (called “prop drilling”).
+Managing global data like:
+
+User authentication info
+
+Theme (dark/light mode)
+
+Language/localization settings
+
+Cart data (in small apps)
+
+For large-scale apps, consider using a state management library like Redux or Zustand instead.
+
+• Question 2: Explain how createContext() and useContext() are used in React for
+sharing state.
+
+createContext()-	Creates a context object
+useContext()-	Reads the context value
+<Provider>-	Supplies the shared state/data
+
+State Management (Redux, Redux-Toolkit or Recoil)
+
+• Question 1: What is Redux, and why is it used in React applications? Explain the core
+concepts of actions, reducers, and the store.
+
+Redux is a state management library commonly used with React to manage global application state in a predictable and centralized way.
+
+Instead of components managing their own local state and passing it through props, Redux stores all state in a single global store, making the data flow more consistent and debuggable.
+
+• Question 2: How does Recoil simplify state management in React compared to Redux?
+
+Recoil is a lightweight state management library for React developed by Facebook, offering a more React-like way to manage global and shared state—with less boilerplate than Redux.
+
+Recoil is ideal for:
+
+Small to medium React apps
+
+Projects that need global/shared state but want simplicity
+
+Developers who prefer React's declarative and hooks-based style
+
+Redux is still powerful for:
+
+Large-scale apps
+
+Apps with complex state logic and debugging needs
+
+Enterprise-level workflows with middleware like Thunk/Saga
+
+
+ -->
